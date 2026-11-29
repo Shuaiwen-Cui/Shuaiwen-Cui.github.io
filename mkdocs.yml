@@ -78,6 +78,8 @@ theme:
   favicon: static/images/rocket.png
   icon:
     logo: logo
+    edit: material/pencil-outline
+    view: material/file-document-outline
     previous: fontawesome/solid/angle-left
     next: fontawesome/solid/angle-right
     tag:
@@ -204,7 +206,7 @@ extra:
     feedback:
       title: Was this page helpful?
       ratings:
-        - icon: material/thumb-up-outline
+        - icon: material/thumb-up
           name: This page was helpful
           data: 1
           note: >-
