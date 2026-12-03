@@ -172,6 +172,8 @@ Embedded System Hardware and Software Development ｜ Edge Computing and Intelli
 
 - **Cui, S.**, Fu, Y.*, Fu, H., & Shen, W. (2026). Edge-to-Cloud Computing and Intelligence for IoT-based Structural Health Monitoring: A Comprehensive Review. Advanced Engineering Informatics, 71, 104300. [https://doi.org/10.1016/j.aei.2025.104300](https://doi.org/10.1016/j.aei.2025.104300){:target="_blank"} [\[download\]](./RESEARCH/Papers/Edge-to-cloud%20computing%20and%20intelligence%20for%20IoT-based%20Structural%20Health%20Monitoring%20-%20a%20comprehensive%20review.pdf "Open PDF in a new tab"){:target="_blank" rel="noopener"}
 
+- **Cui, S.**, Fu, Y.*, Yu, X., & Zhang, Q. (2026). Structural Intelligence at the Edge: TinySHM for Modal Analysis and Damage Detection. In *Proceedings of the 2nd International Conference on Engineering Structures (ICES 2026)*. Brisbane, Australia. (🏆 **Best Conference Paper Award**) [\[certificate\]](./static/images/ices2026-best-paper-certificate.jpg "Open certificate in a new tab"){:target="_blank" rel="noopener"}
+
 - **Cui, S.**, Fu, Y.*, Fu, H., Yu, X., & Shen, W. (2025). Smart Adaptive Trigger Sensing Powered by Edge Intelligence and Digital Twin for Energy-Efficient Wireless Structural Health Monitoring. Mechanical Systems and Signal Processing, Volume 241, 2025, 113537. [https://doi.org/10.1016/j.ymssp.2025.113537](https://doi.org/10.1016/j.ymssp.2025.113537){:target="_blank"} [\[download\]](./RESEARCH/Papers/Smart%20adaptive%20trigger%20sensing%20powered%20by%20edge%20intelligence%20and%20digital%20twin%20for%20energy-efficient%20wireless%20Structural%20Health%20Monitoring.pdf "Open PDF in a new tab"){:target="_blank" rel="noopener"}
 
 - **Cui, S.**, Yu, X., & Fu, Y.* (2025). Smart adaptive triggering strategy for edge intelligence enabled energy-efficient sensing. In *Proceedings of the 13th International Conference on Structural Health Monitoring of Intelligent Infrastructure (SHMII-13)*, pp. 609–616. Graz, Austria: Verlag der TU Graz. [https://doi.org/10.3217/978-3-99161-057-1-094](https://doi.org/10.3217/978-3-99161-057-1-094){:target="_blank"} (🏆 **Best Conference Paper Award** 1st/202) [\[download\]](./RESEARCH/Papers/shmii_13_094.pdf "Open PDF in a new tab"){:target="_blank" rel="noopener"}
@@ -218,6 +220,7 @@ CV1711 Engineering Drawing (CAD) and Building Information Modeling (BIM) AY2025/
 
 ## 🏆 __HONORS__
 
+- **Best Conference Paper Award**, 2nd International Conference on Engineering Structures (ICES 2026), Brisbane, Australia, December, 2026. [\[certificate\]](./static/images/ices2026-best-paper-certificate.jpg "Open certificate in a new tab"){:target="_blank" rel="noopener"}
 - **Best Conference Paper Award** (1st/202), 13th International Conference on Structural Health Monitoring of Intelligent Infrastructure, Graz, Austria, September, 2025.
 - **First Place**, 3-Minute Thesis Competition, School of Civil and Environmental Engineering, Nanyang Technological University, Singapore, March, 2025.
 - **Outstanding Graduate**, Tongji University, Shanghai, China, June, 2021.

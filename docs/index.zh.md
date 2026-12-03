@@ -172,6 +172,8 @@ comments: false
 
 - **Cui, S.**, Fu, Y.*, Fu, H., & Shen, W. (2026). Edge-to-Cloud Computing and Intelligence for IoT-based Structural Health Monitoring: A Comprehensive Review. Advanced Engineering Informatics, 71, 104300. [https://doi.org/10.1016/j.aei.2025.104300](https://doi.org/10.1016/j.aei.2025.104300){:target="_blank"} [\[下载\]](./RESEARCH/Papers/Edge-to-cloud%20computing%20and%20intelligence%20for%20IoT-based%20Structural%20Health%20Monitoring%20-%20a%20comprehensive%20review.pdf "在新标签页打开 PDF"){:target="_blank" rel="noopener"}
 
+- **Cui, S.**, Fu, Y.*, Yu, X., & Zhang, Q. (2026). Structural Intelligence at the Edge: TinySHM for Modal Analysis and Damage Detection. In *Proceedings of the 2nd International Conference on Engineering Structures (ICES 2026)*. Brisbane, Australia. (🏆 **最佳会议论文**) [\[证书\]](./static/images/ices2026-best-paper-certificate.jpg "在新标签页打开证书"){:target="_blank" rel="noopener"}
+
 - **Cui, S.**, Fu, Y.*, Fu, H., Yu, X., & Shen, W. (2025). Smart Adaptive Trigger Sensing Powered by Edge Intelligence and Digital Twin for Energy-Efficient Wireless Structural Health Monitoring.  Mechanical Systems and Signal Processing, Volume 241, 2025, 113537. [https://doi.org/10.1016/j.ymssp.2025.113537](https://doi.org/10.1016/j.ymssp.2025.113537){:target="_blank"} [\[下载\]](./RESEARCH/Papers/Smart%20adaptive%20trigger%20sensing%20powered%20by%20edge%20intelligence%20and%20digital%20twin%20for%20energy-efficient%20wireless%20Structural%20Health%20Monitoring.pdf "在新标签页打开 PDF"){:target="_blank" rel="noopener"}
 
 - **Cui, S.**, Yu, X., & Fu, Y.* (2025). Smart adaptive triggering strategy for edge intelligence enabled energy-efficient sensing. In *Proceedings of the 13th International Conference on Structural Health Monitoring of Intelligent Infrastructure (SHMII-13)*, pp. 609–616. Graz, Austria: Verlag der TU Graz. [https://doi.org/10.3217/978-3-99161-057-1-094](https://doi.org/10.3217/978-3-99161-057-1-094){:target="_blank"} (🏆 **最佳会议论文** 1st/202) [\[下载\]](./RESEARCH/Papers/shmii_13_094.pdf "在新标签页打开 PDF"){:target="_blank" rel="noopener"}
@@ -218,6 +220,7 @@ CV1711 工程制图（CAD）与建筑信息模型（BIM）2025/2026学年
 
 ## 🏆 __荣誉__
 
+- **最佳会议论文奖**，第2届工程结构国际会议（ICES 2026），澳大利亚布里斯班，2026年12月。[\[证书\]](./static/images/ices2026-best-paper-certificate.jpg "在新标签页打开证书"){:target="_blank" rel="noopener"}
 - **最佳会议论文奖**（1st/202），第13届智能基础设施结构健康监测国际会议，奥地利格拉茨，2025年9月。
 - **第一名**，三分钟论文演讲展示竞赛，南洋理工大学土木与环境工程学院，新加坡，2025年3月。
 - **同济大学优秀毕业生**，中国上海，2021年6月。
