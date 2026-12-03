@@ -208,6 +208,7 @@ comments: false
 - Engineering Applications of Artificial Intelligence
 - Nature Scientific Reports
 - Urban Informatics
+- IEEE Internet of Things Journal
 
 ## 👨‍🏫 __教学__
 
