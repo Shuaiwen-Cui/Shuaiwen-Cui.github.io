@@ -4,6 +4,14 @@ This page expands **2.8 SSI** from the [SHM roadmap](../shm.en.md). **Stochastic
 
 ---
 
+## Interactive 3D anatomy
+
+<iframe src="/LEARNING/SHM/OMA3D/ssi-en.html" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px" title="SSI 3D anatomy"></iframe>
+
+Each plate is one computation step, run live in your browser on a synthetic five-storey shear frame; drag to rotate and use the step list to walk through the pipeline. [Open full screen](/LEARNING/SHM/OMA3D/ssi-en.html){target=_blank} or see [all six methods in 3D](../OMA3D/oma3d.en.md).
+
+---
+
 ## 1. Motivation and context
 
 ### 1.1 Why output-only identification?

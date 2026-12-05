@@ -10,6 +10,14 @@
 
 ---
 
+## 交互式三维解剖
+
+<iframe src="/LEARNING/SHM/OMA3D/pp-zh.html" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px" title="PP 三维解剖"></iframe>
+
+每块平台是一个计算步骤，在浏览器中对合成的五层剪切框架实时运行；拖动可旋转，用右侧步骤列表逐步查看。[全屏打开](/LEARNING/SHM/OMA3D/pp-zh.html){target=_blank}，或查看[六种方法的三维解剖](../OMA3D/oma3d.zh.md)。
+
+---
+
 ## 概念
 
 **核心思路** — 在响应（或 FRF）的频域表示上，**主峰所在频率** 即 **阻尼固有频率** （轻阻尼时 ≈ 无阻尼 \(\omega_n\)；在每个峰对应的频率 \(\omega_r\) 处，**各通道振幅之比** 近似该阶 **相对振型** \(\phi_j/\phi_{\mathrm{ref}}\)。即：峰位 → 频率；峰处振幅比 → 振型。

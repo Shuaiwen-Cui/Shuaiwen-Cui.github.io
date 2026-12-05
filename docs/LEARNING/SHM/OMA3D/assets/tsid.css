@@ -1,0 +1,94 @@
+/* VOICE work: a technical explainer for a thesis defence, precise and quiet
+   IDEA an anatomy atlas plate of an algorithm: every computation a specimen on its own plate, data drawn as particles flowing between them
+   PICTURE a live three.js scene, plates along an S-path, the current step lit, the others ghosted
+   COLOUR deep sea #0a2540 ground, sky #8fd3ff for data, white ink, signal pink #ff5c8a for the active flow and the results
+   TYPE Hanken Grotesk 300 large + Hanken Grotesk / Noto Sans SC text
+   LAYOUT laptop: title band with method tabs and four figures; 3D view left, step panel right; results band below. phone: title, view, steps */
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071a2e;--panel:#0b2a49;--ink:#fff;--mut:#a9c4dd;--sky:#8fd3ff;--pink:#ff5c8a;--line:rgba(143,211,255,.2)}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 "Hanken Grotesk","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.top{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px 44px;align-items:end;padding-bottom:24px}
+.methods{grid-column:1/-1;display:flex;gap:6px;flex-wrap:wrap}
+.methods a,.methods span{display:inline-flex;align-items:center;min-height:36px;padding:0 15px;border:1px solid var(--line);border-radius:999px;color:var(--mut);text-decoration:none;font-weight:600;font-size:14px}
+.methods .on{background:var(--pink);border-color:var(--pink);color:#fff}
+.methods a:hover{border-color:var(--sky);color:#fff}
+h1{font-weight:300;font-size:clamp(32px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:8px 0 12px;text-wrap:balance}
+h1 b{font-weight:700}
+.lede{margin:0;color:var(--mut);max-width:62ch;font-size:17px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 26px;border-top:2px solid var(--sky);padding-top:14px}
+.facts div{display:flex;flex-direction:column}
+.facts b{font-size:clamp(20px,2.2vw,28px);font-weight:600;line-height:1.2}
+.facts span{font-size:13px;color:var(--mut)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,390px);height:min(82vh,800px);min-height:560px;border-block:1px solid var(--line)}
+.view{position:relative;background:var(--deep);overflow:hidden}
+.view canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.sl{position:absolute;white-space:nowrap;font-size:13.5px;color:var(--mut);line-height:1.3}
+.sl b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;border:1px solid var(--sky);color:var(--sky);margin-right:7px;font-size:12px;font-weight:600}
+.sl.on{color:#fff}
+.sl.on b{background:var(--pink);border-color:var(--pink);color:#fff}
+.pl{position:absolute;transform:translate(-50%,-100%);font-size:13px;color:#fff;background:rgba(7,26,46,.78);padding:1px 7px;border-radius:4px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tip{position:absolute;pointer-events:none;background:#fff;color:#071a2e;font-size:13px;padding:3px 9px;border-radius:4px;display:none;white-space:nowrap;font-variant-numeric:tabular-nums;z-index:3}
+.load{position:absolute;inset:0;display:grid;place-items:center;margin:0;color:var(--mut)}
+.hud{position:absolute;left:12px;bottom:12px;right:12px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;pointer-events:none}
+.hud>*{pointer-events:auto}
+.hint{color:var(--mut);font-size:13px;margin-left:6px}
+button{font:inherit;color:inherit}
+.btn{min-height:42px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:rgba(10,37,64,.88);color:#fff;cursor:pointer;font-size:14px}
+.btn:hover{border-color:var(--sky)}
+.btn[aria-pressed=true]{background:var(--sky);color:#071a2e;border-color:var(--sky)}
+.btn:focus-visible,.steps button:focus-visible,.methods a:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.panel{display:flex;flex-direction:column;border-left:1px solid var(--line);background:var(--panel);overflow:hidden}
+.ctrl{display:flex;gap:6px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.ctrl .btn{flex:1}
+.scrollp{overflow:auto;flex:1}
+.steps{list-style:none;margin:0;padding:8px 8px 6px;display:grid;gap:2px}
+.steps button{width:100%;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:center;text-align:left;background:none;border:0;border-radius:8px;padding:6px 8px;cursor:pointer;color:var(--mut);min-height:44px;line-height:1.3}
+.steps button:hover{background:rgba(143,211,255,.06);color:#fff}
+.steps i{font-style:normal;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);font-size:13px}
+.steps small{display:block;font-size:13px;opacity:.8}
+.steps button[aria-current=step]{background:rgba(143,211,255,.12);color:#fff}
+.steps button[aria-current=step] i{background:var(--pink);border-color:var(--pink);color:#fff}
+.detail{padding:4px 18px 24px;border-top:1px solid var(--line)}
+.detail h2{font-size:22px;line-height:1.2;margin:16px 0 4px;font-weight:600}
+.tex{overflow-x:auto;overflow-y:hidden;color:#fff}
+.tex .katex-display{margin:10px 0}
+.tex .katex-display>.katex{font-size:1.04em}
+.detail p{margin:8px 0;color:#dce9f5;font-size:15.5px}
+.dims{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.dims span{font-size:13px;border:1px solid var(--line);border-radius:4px;padding:2px 8px;color:var(--sky);white-space:nowrap}
+.mcu{margin-top:14px;padding:10px 12px;border:1px solid rgba(255,92,138,.45);border-radius:6px;background:rgba(255,92,138,.07);font-size:14.5px;color:#f6dfe7}
+.mcu b{color:var(--pink);margin-right:6px}
+.res{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 44px}
+.res h2{font-size:26px;font-weight:600;line-height:1.15;margin:0 0 12px;letter-spacing:-.01em}
+.flow{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 6px;align-items:center}
+.flow span{font-size:13.5px;padding:4px 11px;border-radius:999px;background:rgba(143,211,255,.12);color:#fff;white-space:nowrap}
+.flow i{color:var(--pink);font-style:normal}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{font-weight:600;color:var(--mut);font-size:13.5px}
+th:first-child,td:first-child{text-align:left}
+td{font-variant-numeric:tabular-nums}
+td.hit{color:var(--pink);font-weight:600}
+.extra{margin:10px 0 0;color:var(--mut);font-size:14px}
+.bench h3{font-size:15px;font-weight:600;margin:14px 0 6px;color:var(--mut)}
+.bench h3:first-of-type{margin-top:0}
+.row{display:grid;grid-template-columns:4.6em minmax(0,1fr) 6.6em;gap:10px;align-items:center;font-size:14px;margin:3px 0;color:var(--mut)}
+.row .bar{height:12px;background:rgba(143,211,255,.28);border-radius:2px}
+.row.on{color:#fff}
+.row.on .bar{background:var(--pink)}
+.row span:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{grid-column:1/-1;font-size:13.5px;color:var(--mut);max-width:96ch;margin:0}
+.err{position:absolute;inset:0;display:grid;place-items:center;padding:24px;text-align:center;color:var(--pink);margin:0}
+@media(max-width:900px){.top{grid-template-columns:1fr}.stage{grid-template-columns:1fr;height:auto;min-height:0}.view{height:64vh;min-height:380px}.panel{border-left:0;border-top:1px solid var(--line)}.scrollp{overflow:visible}.res{grid-template-columns:1fr}}
+@media(max-width:600px){.hint{display:none}.steps{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}th,td{padding:6px 5px}table{font-size:13px}.lede{font-size:16px}}
+.methods .lang{margin-left:auto;border-style:dashed;color:var(--sky)}
+.methods .lang:hover{border-style:solid}
+table.glance td{text-align:left;white-space:normal;min-width:6em}
+table.glance th{text-align:left}
+table.glance tr.on td{color:#fff;background:rgba(255,92,138,.16)}
+table.glance tr.on td:first-child{color:var(--pink);font-weight:600}

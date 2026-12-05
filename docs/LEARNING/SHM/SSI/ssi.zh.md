@@ -4,6 +4,14 @@
 
 ---
 
+## 交互式三维解剖
+
+<iframe src="/LEARNING/SHM/OMA3D/ssi-zh.html" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px" title="SSI 三维解剖"></iframe>
+
+每块平台是一个计算步骤，在浏览器中对合成的五层剪切框架实时运行；拖动可旋转，用右侧步骤列表逐步查看。[全屏打开](/LEARNING/SHM/OMA3D/ssi-zh.html){target=_blank}，或查看[六种方法的三维解剖](../OMA3D/oma3d.zh.md)。
+
+---
+
 ## 1. 动机与背景
 
 ### 1.1 为什么需要「仅输出」识别？

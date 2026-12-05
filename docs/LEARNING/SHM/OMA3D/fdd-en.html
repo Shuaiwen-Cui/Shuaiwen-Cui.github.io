@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FDD 3D Anatomy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&family=Noto+Sans+SC:wght@300;400;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="assets/tsid.css">
+</head>
+<body>
+<header class="band top">
+  <nav class="methods" id="nav" aria-label="Six OMA methods"></nav>
+  <div>
+    <h1><b>FDD</b> Frequency Domain Decomposition</h1>
+    <p class="lede">Keeps the phase between channels: the 5 × 5 cross-spectral matrix at every line is reduced to its dominant singular pair. The first singular value traces the CMIF curve that gives the frequencies; its singular vector gives the mode shape.</p>
+  </div>
+  <div class="facts" id="facts"></div>
+</header>
+<main class="stage">
+  <div class="view" id="view">
+    <div class="labels" id="labels"></div><div class="tip" id="tip"></div><p class="load" id="load">Loading the 3D view…</p>
+    <div class="hud"><button class="btn" id="iso" type="button" aria-pressed="true">Isolate step</button><button class="btn" id="home" type="button">Overview</button><span class="hint">Drag to rotate, scroll to zoom, hover to read values</span></div>
+  </div>
+  <aside class="panel">
+    <div class="ctrl"><button class="btn" id="prev" type="button">Previous</button><button class="btn" id="play" type="button" aria-pressed="false" data-pause="Pause">Autoplay</button><button class="btn" id="next" type="button">Next</button></div>
+    <div class="scrollp"><ol class="steps" id="steps"></ol><div class="detail" id="dt" aria-live="polite"></div></div>
+  </aside>
+</main>
+<section class="band res" id="res"></section>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>window.TSID_OPTS={"lang": "en", "mode": "web"};</script>
+<script src="assets/tsid.js"></script>
+<script src="assets/fdd.js"></script>
+<script>TSID.start(window.TSID_M);</script>
+</body>
+</html>

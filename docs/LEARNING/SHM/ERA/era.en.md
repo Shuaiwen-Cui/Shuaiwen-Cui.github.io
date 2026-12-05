@@ -10,6 +10,14 @@ This page expands **2.7 ERA / NExT-ERA** from the [SHM roadmap](../shm.en.md): *
 
 ---
 
+## Interactive 3D anatomy
+
+<iframe src="/LEARNING/SHM/OMA3D/era-en.html" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px" title="ERA 3D anatomy"></iframe>
+
+Each plate is one computation step, run live in your browser on a synthetic five-storey shear frame; drag to rotate and use the step list to walk through the pipeline. [Open full screen](/LEARNING/SHM/OMA3D/era-en.html){target=_blank} or see [all six methods in 3D](../OMA3D/oma3d.en.md).
+
+---
+
 ## Concept
 
 **Core idea** — **ERA** (Eigensystem Realization Algorithm) is a time-domain identification method: from impulse or free-decay sequences we form Markov parameters, assemble a Hankel matrix, perform SVD and truncation to get a minimal realisation, yielding a discrete state-space \((\mathbf{A},\mathbf{B},\mathbf{C})\); the eigenvalues of \(\mathbf{A}\) give continuous-time poles (natural frequency and damping ratio), and \(\mathbf{C}\) with eigenvectors give mode shapes. **NExT** (Natural Excitation Technique) states that under white or broadband ambient excitation, the cross-correlation of two response channels satisfies the same homogeneous differential equation as the impulse response, so we can estimate auto/cross-correlations from output-only data and use them as “equivalent impulse response” in ERA, i.e. **NExT-ERA**. In short: ERA is impulse/free decay → Markov → Hankel → SVD → state-space → modes; NExT-ERA is output-only → correlation estimate → equivalent impulse → ERA.

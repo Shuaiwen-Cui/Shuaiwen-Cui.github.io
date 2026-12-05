@@ -10,6 +10,14 @@ This page expands **2.1 PP** from the [SHM roadmap](../shm.en.md): how to quickl
 
 ---
 
+## Interactive 3D anatomy
+
+<iframe src="/LEARNING/SHM/OMA3D/pp-en.html" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px" title="PP 3D anatomy"></iframe>
+
+Each plate is one computation step, run live in your browser on a synthetic five-storey shear frame; drag to rotate and use the step list to walk through the pipeline. [Open full screen](/LEARNING/SHM/OMA3D/pp-en.html){target=_blank} or see [all six methods in 3D](../OMA3D/oma3d.en.md).
+
+---
+
 ## Concept
 
 **Core idea** — On a frequency-domain representation of the response (or of the FRF), the **frequencies of the dominant peaks** are the **damped natural frequencies** (for light damping, ≈ undamped \(\omega_n\)). At each peak frequency \(\omega_r\), the **ratio of amplitudes across channels** approximates the **relative mode shape** \(\phi_j/\phi_{\mathrm{ref}}\). So: peaks → frequencies; amplitude ratio at each peak → mode shape.

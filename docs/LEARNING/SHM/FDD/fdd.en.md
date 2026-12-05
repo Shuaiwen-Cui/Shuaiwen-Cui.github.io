@@ -4,6 +4,14 @@ This page expands **2.5 FDD / EFDD** from the [SHM roadmap](../shm.en.md): decom
 
 ---
 
+## Interactive 3D anatomy
+
+<iframe src="/LEARNING/SHM/OMA3D/fdd-en.html" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px" title="FDD 3D anatomy"></iframe>
+
+Each plate is one computation step, run live in your browser on a synthetic five-storey shear frame; drag to rotate and use the step list to walk through the pipeline. The EFDD extension has its own view: [EFDD in 3D](/LEARNING/SHM/OMA3D/efdd-en.html){target=_blank}. [Open full screen](/LEARNING/SHM/OMA3D/fdd-en.html){target=_blank} or see [all six methods in 3D](../OMA3D/oma3d.en.md).
+
+---
+
 ## Concept
 
 **Core idea** — For output-only data (ambient excitation), the **power spectral density (PSD) matrix** of the responses contains modal information. At each frequency, perform **singular value decomposition (SVD)** of the PSD matrix; the **dominant singular vector** (first left singular vector) approximates the **mode shape**, and the **first singular value** (largest) peaks at natural frequencies. **EFDD** improves damping estimates by fitting a single-mode model to the singular value curve around each peak. So FDD is: **estimate PSD matrix** → **SVD at each frequency** → **extract mode shapes and frequencies** → **(EFDD) fit damping**.

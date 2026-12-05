@@ -4,6 +4,14 @@
 
 ---
 
+## 交互式三维解剖
+
+<iframe src="/LEARNING/SHM/OMA3D/fdd-zh.html" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px" title="FDD 三维解剖"></iframe>
+
+每块平台是一个计算步骤，在浏览器中对合成的五层剪切框架实时运行；拖动可旋转，用右侧步骤列表逐步查看。EFDD 的扩展步骤另有一页：[EFDD 三维解剖](/LEARNING/SHM/OMA3D/efdd-zh.html){target=_blank}。[全屏打开](/LEARNING/SHM/OMA3D/fdd-zh.html){target=_blank}，或查看[六种方法的三维解剖](../OMA3D/oma3d.zh.md)。
+
+---
+
 ## 概念
 
 **核心思路** — 对于仅输出数据（环境激励），响应的 **功率谱密度（PSD）矩阵** 包含模态信息。在每个频率处，对 PSD 矩阵做 **奇异值分解（SVD）**；**主奇异向量**（第一左奇异向量）近似 **振型**，**第一奇异值**（最大）在固有频率处出现峰值。**EFDD** 通过在每处峰值附近对奇异值曲线拟合单模态模型改进阻尼估计。因此 FDD 的流程是：**估计 PSD 矩阵** → **各频率处 SVD** → **提取振型与频率** → **（EFDD）拟合阻尼**。

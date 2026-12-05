@@ -181,6 +181,7 @@ plugins:
             FDD: 频域分解法
             ERA: 特征系统实现算法
             SSI: 随机子空间识别
+            OMA-3D: 模态识别三维解剖
             RESEARCH: 研究
             PhD STUDIES: 攻博期间研究
             MEng STUDIES: 读硕期间研究
@@ -400,6 +401,7 @@ nav:
         - FDD: "LEARNING/SHM/FDD/fdd.md"
         - ERA: "LEARNING/SHM/ERA/era.md"
         - SSI: "LEARNING/SHM/SSI/ssi.md"
+        - OMA-3D: "LEARNING/SHM/OMA3D/oma3d.md"
   - RESEARCH: 
     - PhD STUDIES: "RESEARCH/PhD/phd.md"
     - MEng STUDIES: "RESEARCH/MEng/meng.md"

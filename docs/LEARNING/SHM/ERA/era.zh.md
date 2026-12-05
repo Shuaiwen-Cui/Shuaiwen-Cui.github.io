@@ -10,6 +10,14 @@
 
 ---
 
+## 交互式三维解剖
+
+<iframe src="/LEARNING/SHM/OMA3D/era-zh.html" width="100%" height="860" loading="lazy" style="border:0;border-radius:8px" title="ERA 三维解剖"></iframe>
+
+每块平台是一个计算步骤，在浏览器中对合成的五层剪切框架实时运行；拖动可旋转，用右侧步骤列表逐步查看。[全屏打开](/LEARNING/SHM/OMA3D/era-zh.html){target=_blank}，或查看[六种方法的三维解剖](../OMA3D/oma3d.zh.md)。
+
+---
+
 ## 概念
 
 **核心思路** — **ERA**（Eigensystem Realization Algorithm）是时域辨识方法：从脉冲响应或自由衰减序列得到 Markov 参数，排成 Hankel 矩阵，做 SVD 并截断得到最小实现，即离散状态空间 \((\mathbf{A},\mathbf{B},\mathbf{C})\)；由 \(\mathbf{A}\) 的特征值得连续时间极点（固有频率、阻尼比），由 \(\mathbf{C}\) 与特征向量得振型。 **NExT**（Natural Excitation Technique）指出：在白噪声或宽频环境激励下，两通道响应的互相关与脉冲响应满足同一齐次微分方程，故仅输出数据估计的自/互相关可当作“等效脉冲响应”代入 ERA，即 **NExT-ERA**。流程：ERA 为 脉冲/自由衰减 → Markov → Hankel → SVD → 状态空间 → 模态；NExT-ERA 为 仅输出 → 相关估计 → 等效脉冲 → ERA。
