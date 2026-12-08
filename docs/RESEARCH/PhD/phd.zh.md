@@ -54,6 +54,18 @@
 
 </div>
 
+<div class="grid cards" markdown>
+
+-   :material-file:{ .lg .middle } __会议论文 - 2nd International Conference on Engineering Structures (ICES 2026)__
+
+    ---
+
+    **Cui, S.**, Fu, Y.\*, Yu, X., & Zhang, Q. (2026). Structural Intelligence at the Edge: TinySHM for Modal Analysis and Damage Detection. In *Proceedings of the 2nd International Conference on Engineering Structures (ICES 2026)*. Brisbane, Australia. (🏆 **最佳会议论文**)
+
+    [:octicons-arrow-right-24: 证书](../../static/images/ices2026-best-paper-certificate.jpg){:target="_blank" rel="noopener"}
+
+</div>
+
 <div class="liftnode-hero"><video autoplay loop muted playsinline preload="metadata" aria-label="LiftNode 机械装配爆炸动画" poster="../../../../RESEARCH/PhD/LIFTNODE-EXPLODED-zh.jpg" style="display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:#0b0e14;box-shadow:0 12px 32px rgba(0,0,0,.25)"><source src="../../../../RESEARCH/PhD/LIFTNODE-EXPLODED-zh.mp4" type="video/mp4"></video></div>
 
 *LiftNode 机械装配爆炸动画：盖板升起 → 四面侧壁展开 → 主控板、传感器扩展板、BMS 与电池组逐层分离 · <a href="http://www.cuishuaiwen.com:8100/HARDWARE-ESP/MECHANICAL/mechanical/" target="_blank">可交互 3D 模型</a>*
