@@ -10,7 +10,7 @@
 
     跟着分步图解看程序如何执行，再用 C、C++ 和 Python 动手实现数据结构与算法。
 
-    [:octicons-arrow-right-24: 在 GitHub 查看](https://github.com/Shuaiwen-Cui/EASY-CODING){:target="_blank" rel="noopener"}
+    [:octicons-arrow-right-24: 进入课程](http://www.cuishuaiwen.com:9400/){:target="_blank" rel="noopener"} · [GitHub](https://github.com/Shuaiwen-Cui/EASY-CODING){:target="_blank" rel="noopener"}
 
 </div>
 

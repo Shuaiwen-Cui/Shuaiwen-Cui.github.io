@@ -37,7 +37,7 @@
 
     Adjust parameters in interactive animations, see how predictions change, and check the results in Python.
 
-    [:octicons-arrow-right-24: View on GitHub](https://github.com/Shuaiwen-Cui/EASY-AI){:target="_blank" rel="noopener"}
+    [:octicons-arrow-right-24: Open course](http://www.cuishuaiwen.com:9500/){:target="_blank" rel="noopener"} · [GitHub](https://github.com/Shuaiwen-Cui/EASY-AI){:target="_blank" rel="noopener"}
 
 </div>
 

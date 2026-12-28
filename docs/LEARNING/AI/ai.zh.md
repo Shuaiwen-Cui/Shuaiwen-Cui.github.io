@@ -37,7 +37,7 @@
 
     在交互动画中调整参数，观察模型预测如何变化，再用 Python 验证结果。
 
-    [:octicons-arrow-right-24: 在 GitHub 查看](https://github.com/Shuaiwen-Cui/EASY-AI){:target="_blank" rel="noopener"}
+    [:octicons-arrow-right-24: 进入课程](http://www.cuishuaiwen.com:9500/zh/){:target="_blank" rel="noopener"} · [GitHub](https://github.com/Shuaiwen-Cui/EASY-AI){:target="_blank" rel="noopener"}
 
 </div>
 

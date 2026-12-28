@@ -10,7 +10,7 @@ Resources for studying computer science, starting with programming languages.
 
     Trace programs step by step, then implement data structures and algorithms in C, C++, and Python. Lessons are in Chinese.
 
-    [:octicons-arrow-right-24: View on GitHub](https://github.com/Shuaiwen-Cui/EASY-CODING){:target="_blank" rel="noopener"}
+    [:octicons-arrow-right-24: Open course](http://www.cuishuaiwen.com:9400/){:target="_blank" rel="noopener"} · [GitHub](https://github.com/Shuaiwen-Cui/EASY-CODING){:target="_blank" rel="noopener"}
 
 </div>
 
