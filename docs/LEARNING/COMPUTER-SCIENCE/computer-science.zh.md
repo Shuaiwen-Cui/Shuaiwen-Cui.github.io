@@ -2,6 +2,18 @@
 
 汇集计算机科学的学习资源，从编程语言开始，逐步扩展相关内容。
 
+<div class="grid cards" markdown>
+
+-   :material-code-tags:{ .lg .middle } __EASY-CODING__
+
+    ---
+
+    跟着分步图解看程序如何执行，再用 C、C++ 和 Python 动手实现数据结构与算法。
+
+    [:octicons-arrow-right-24: 在 GitHub 查看](https://github.com/Shuaiwen-Cui/EASY-CODING){:target="_blank" rel="noopener"}
+
+</div>
+
 ## 编程语言
 
 Learn X in Y Minutes 通过带注释的代码示例介绍语言语法与特性，适合快速入门和语法回顾。

@@ -2,6 +2,18 @@
 
 Resources for studying computer science, starting with programming languages.
 
+<div class="grid cards" markdown>
+
+-   :material-code-tags:{ .lg .middle } __EASY-CODING__
+
+    ---
+
+    Trace programs step by step, then implement data structures and algorithms in C, C++, and Python. Lessons are in Chinese.
+
+    [:octicons-arrow-right-24: View on GitHub](https://github.com/Shuaiwen-Cui/EASY-CODING){:target="_blank" rel="noopener"}
+
+</div>
+
 ## Programming Languages
 
 Learn X in Y Minutes introduces language syntax and features through annotated code examples. Use these guides for a quick introduction or a syntax refresher.

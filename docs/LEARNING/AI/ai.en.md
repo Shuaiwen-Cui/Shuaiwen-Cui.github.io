@@ -31,6 +31,14 @@
 
     [:octicons-arrow-right-24: Open](ROADMAP/roadmap.md)
 
+-   :material-brain:{ .lg .middle } __EASY-AI__
+
+    ---
+
+    Adjust parameters in interactive animations, see how predictions change, and check the results in Python.
+
+    [:octicons-arrow-right-24: View on GitHub](https://github.com/Shuaiwen-Cui/EASY-AI){:target="_blank" rel="noopener"}
+
 </div>
 
 ## Knowledge

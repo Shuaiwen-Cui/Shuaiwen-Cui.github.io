@@ -31,6 +31,14 @@
 
     [:octicons-arrow-right-24: 进入](ROADMAP/roadmap.md)
 
+-   :material-brain:{ .lg .middle } __EASY-AI__
+
+    ---
+
+    在交互动画中调整参数，观察模型预测如何变化，再用 Python 验证结果。
+
+    [:octicons-arrow-right-24: 在 GitHub 查看](https://github.com/Shuaiwen-Cui/EASY-AI){:target="_blank" rel="noopener"}
+
 </div>
 
 ## 知识体系
