@@ -221,7 +221,7 @@ CV1711 工程制图（CAD）与建筑信息模型（BIM）2025/2026学年
 
 ## 🏆 __荣誉__
 
-- **最佳会议论文奖**，第2届工程结构国际会议（ICES 2026），澳大利亚布里斯班，2026年12月。[\[证书\]](./static/images/ices2026-best-paper-certificate.jpg "在新标签页打开证书"){:target="_blank" rel="noopener"}
+- **最佳会议论文奖**，第2届工程结构国际会议（ICES 2026），澳大利亚布里斯班，2026年12月。[\[证书\]](./static/images/ices2026-best-paper-certificate.jpg "在新标签页打开证书"){:target="_blank" rel="noopener"} [\[新闻\]](https://www.ntu.edu.sg/cee/news/asst-prof-fu-yuguang--best-paper-award-at-ices-2026 "在新标签页打开 NTU 新闻报道"){:target="_blank" rel="noopener"}
 - **最佳会议论文奖**（1st/202），第13届智能基础设施结构健康监测国际会议，奥地利格拉茨，2025年9月。 [\[颁奖照片\]](./static/images/shmii13-best-paper-award-photo.jpg "在新标签页打开颁奖照片"){:target="_blank" rel="noopener"} [\[颁奖幻灯片\]](./static/images/shmii13-best-paper-award-slide.jpg "在新标签页打开颁奖幻灯片"){:target="_blank" rel="noopener"}
 - **第一名**，三分钟论文演讲展示竞赛，南洋理工大学土木与环境工程学院，新加坡，2025年3月。
 - **同济大学优秀毕业生**，中国上海，2021年6月。

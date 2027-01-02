@@ -106,6 +106,8 @@ Extension Board
 
     [:octicons-arrow-right-24: Certificate](../../static/images/ices2026-best-paper-certificate.jpg){:target="_blank" rel="noopener"}
 
+    [:octicons-arrow-right-24: NTU CEE News](https://www.ntu.edu.sg/cee/news/asst-prof-fu-yuguang--best-paper-award-at-ices-2026){:target="_blank" rel="noopener"}
+
 </div>
 
 ### __1.2 Cloud Platform__

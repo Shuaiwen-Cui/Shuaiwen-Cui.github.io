@@ -221,7 +221,7 @@ CV1711 Engineering Drawing (CAD) and Building Information Modeling (BIM) AY2025/
 
 ## 🏆 __HONORS__
 
-- **Best Conference Paper Award**, 2nd International Conference on Engineering Structures (ICES 2026), Brisbane, Australia, December, 2026. [\[certificate\]](./static/images/ices2026-best-paper-certificate.jpg "Open certificate in a new tab"){:target="_blank" rel="noopener"}
+- **Best Conference Paper Award**, 2nd International Conference on Engineering Structures (ICES 2026), Brisbane, Australia, December, 2026. [\[certificate\]](./static/images/ices2026-best-paper-certificate.jpg "Open certificate in a new tab"){:target="_blank" rel="noopener"} [\[news\]](https://www.ntu.edu.sg/cee/news/asst-prof-fu-yuguang--best-paper-award-at-ices-2026 "Open NTU CEE news in a new tab"){:target="_blank" rel="noopener"}
 - **Best Conference Paper Award** (1st/202), 13th International Conference on Structural Health Monitoring of Intelligent Infrastructure, Graz, Austria, September, 2025. [\[award photo\]](./static/images/shmii13-best-paper-award-photo.jpg "Open award photo in a new tab"){:target="_blank" rel="noopener"} [\[award slide\]](./static/images/shmii13-best-paper-award-slide.jpg "Open award slide in a new tab"){:target="_blank" rel="noopener"}
 - **First Place**, 3-Minute Thesis Competition, School of Civil and Environmental Engineering, Nanyang Technological University, Singapore, March, 2025.
 - **Outstanding Graduate**, Tongji University, Shanghai, China, June, 2021.

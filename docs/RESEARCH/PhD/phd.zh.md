@@ -108,6 +108,8 @@
 
     [:octicons-arrow-right-24: 证书](../../static/images/ices2026-best-paper-certificate.jpg){:target="_blank" rel="noopener"}
 
+    [:octicons-arrow-right-24: NTU 新闻报道（英文）](https://www.ntu.edu.sg/cee/news/asst-prof-fu-yuguang--best-paper-award-at-ices-2026){:target="_blank" rel="noopener"}
+
 </div>
 
 ### __1.2 云平台__
